@@ -1,0 +1,19 @@
+{
+  "name": "livekit-token-server",
+  "version": "1.0.0",
+  "description": "Example backend token server for LiveKit",
+  "main": "backend-token-server-example.js",
+  "scripts": {
+    "start": "node backend-token-server-example.js",
+    "dev": "nodemon backend-token-server-example.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "livekit-server-sdk": "^2.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
